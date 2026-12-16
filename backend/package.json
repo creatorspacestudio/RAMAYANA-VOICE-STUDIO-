@@ -1,0 +1,18 @@
+{
+  "name": "ramayana-voice-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Secure API for RAMAYANA: THE LEGACY Voice Recording Studio",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "firebase-admin": "^13.0.2",
+    "helmet": "^8.0.0"
+  }
+}
